@@ -6,6 +6,7 @@ import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.ie.InternetExplorerDriver;
 import org.openqa.selenium.safari.SafariDriver;
+import org.testng.annotations.Test;
 
 public class BrowserFactory {
     static WebDriver driver;
@@ -25,4 +26,9 @@ public class BrowserFactory {
         driver.get(url);
         return driver;
     }
+    @Test
+    public void runBrowser() {
+        startBrowser("chrome", "https://ndosisimplifiedautomation.vercel.app/");
+    }
+
 }
